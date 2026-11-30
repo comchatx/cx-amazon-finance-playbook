@@ -8,7 +8,7 @@
 - The weight that sets the fee differs by store: the EU and IN use the greater of unit weight and dimensional weight for parcels and oversize, AU uses a different dimensional divisor, CA uses the greater of actual and dimensional weight, and JP sizes items by the sum of the three sides. (P-ful-26)
 - Envelopes, low-price FBA and special oversize use unit weight in the EU, and envelopes do in AU. (P-ful-26)
 - The weight rule and divisor are on the store's page (EU/UK: the *Rate Card Europe Fees* in force, "Calculating your FBA fees"), and a SKU's Amazon-measured dimensions and tier are in `GET_FBA_ESTIMATED_FBA_FEES_TXT_DATA`. (P-ful-26)
-- Amazon's own measurement sets every size-tier-based fee, except that on Amazon.de (large and heavy-bulky items aside), .co.uk, .fr, .it and .es the seller's certified dimensions calculate FBA fees (the last four from 2026-05-05); whether storage follows is on no page read. (P-ful-2)
+- Amazon's own measurement sets every size-tier-based fee, save where a store takes the seller's certified dimensions: @comchatx/cx-amazon-claims-playbook, its fee-claims skill. (P-ful-2)
 - A dimension-based fee reimbursement must be requested within a window from the charge, stated on Seller Central help *FBA fees reimbursement policy: Weight and dimensions*; the date a fee was charged is its `postedDate` in `listTransactions`. (P-ful-2)
 - Remeasurement happens only through Seller Central, with per-FNSKU and per-account limits. (P-ful-2)
 - Whether a fee figure includes tax differs by store: JP fulfilment fees include consumption tax, MX fees include IVA, IN fees exclude GST, which is added, AU fees exclude GST, and EU manual processing fees have VAT assessed in addition where applicable. (P-ful-27)
