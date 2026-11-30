@@ -25,7 +25,7 @@ description: "Which SP-API read carries each figure of a seller's Amazon money, 
 
 - Orders v2026-01-01 carries proceeds and the tax collection model, but no Amazon fee (P-api-20).
 - Data Kiosk Economics returns per-product sales, fees by type, ads, entered costs and `netProceeds`, two years back (P-api-22).
-- Its role differs by page: Brand Analytics per Role Mappings, Selling Partner Insights per Amazon's correction; a live `createQuery` decides; read in Amazon's documents, not yet seen on a live account (P-api-23).
+- Its role: ../refunds-and-reimbursements/references/lines-and-reads.md (P-api-23).
 
 ## References
 

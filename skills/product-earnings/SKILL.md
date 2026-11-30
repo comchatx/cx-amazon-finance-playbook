@@ -9,7 +9,7 @@ description: "What one Amazon product earned after Amazon's charges and the sell
 - In Economics a refunded unit carries no cost, returned or not; read in Amazon's model, not yet seen on a live account. (P-prof-3)
 - Seller costs reach the API only as Economics `cost`: five per-unit fields from SKU Central or Revenue Calculator, null if unset. (P-prof-8)
 - That cost is undated; whether a change rewrites past ranges is read in Amazon's documents, not yet seen on a live account. (P-prof-9)
-- Economics' role: Selling Partner Insights per Amazon's 2024-07-02 correction, Brand Analytics per Role Mappings; read in Amazon's documents, not yet seen on a live account. (P-prof-12)
+- Economics' role: ../refunds-and-reimbursements/references/lines-and-reads.md. (P-prof-12)
 
 ## Account-level charges
 

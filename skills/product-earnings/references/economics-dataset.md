@@ -48,5 +48,5 @@
 
 ## Role
 
-- Amazon's correction of 2024-07-02 says the Economics dataset requires the Selling Partner Insights role, while Role Mappings and the Data Kiosk API page list Brand Analytics as the one required role for every Data Kiosk operation; this is read in Amazon's documents, not yet seen on a live account. (P-prof-12)
+- The role the Economics dataset requires: ../refunds-and-reimbursements/references/lines-and-reads.md. (P-prof-12)
 - The Data Kiosk API page says Data Kiosk checks the requester's roles for each field when the query is created, so the `createQuery` reply shows which role applies to a seller's app. (P-prof-12)

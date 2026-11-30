@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.5
+
+- How Amazon values a reimbursement and when it takes one back are in the claims playbook's `claim-value` skill; `refunds-and-reimbursements` keeps that a reimbursement is booked at the amount paid.
+- Corrected: which store each claim-window post is for, the UK's warehouse-lost claims, the account status a claim needs, the customer-returns band, certified dimensions in Europe, and the role Data Kiosk Economics needs, stated once.
+
 ## 0.1.4
 
 - The tile's mark on the Plugins page is the signed drawing.
