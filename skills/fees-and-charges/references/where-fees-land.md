@@ -20,7 +20,7 @@
 - Economics splits a date range at an Amazon fee-change date, and its schema can lag Amazon's release notes on new fee types. (P-sell-31)
 - Economics `fees[]` holds charged fees per product and date with the properties, such as size tier, that set them, and keeps query results 30 days. (P-ful-18)
 - `economicsPreview` previews the named fulfilment, storage, aged, low-inventory, placement and Pan-EU oversize fees, among others, up to 120 days ahead. (P-ful-18)
-- The role economics needs conflicts between Amazon's pages: Role Mappings and the Data Kiosk API page give Brand Analytics, while the changelog *Correction: Data Kiosk role requirements* says "The Economics dataset requires the Selling Partner Insights role"; read in Amazon's documents, not yet seen on a live account. (P-ful-18)
+- The role economics needs: ../refunds-and-reimbursements/references/lines-and-reads.md. (P-ful-18)
 
 ## Estimates
 

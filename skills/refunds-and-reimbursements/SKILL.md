@@ -1,6 +1,6 @@
 ---
 name: refunds-and-reimbursements
-description: "What refunds, returns, claims and reimbursements do to an Amazon seller's money: customer refunds and which part of the referral fee and the FBA fee comes back (less the refund administration fee), returnless and partial refunds, restocking fees and return labels, A-to-z Guarantee claims, chargebacks and SAFE-T claims, FBA inventory reimbursements for lost or damaged inventory, missing inbound, customer returns and removals (IDR portal, Manage Your Sourcing Cost valuation, reversals, claim windows), the Reimbursements report GET_FBA_REIMBURSEMENTS_DATA, refund, chargeback and reimbursement lines in Finances and the settlement report, and Grade and Resell, donations, liquidation defaults and Amazon Resale. For any seller question about what a refund or return cost, what Amazon reimbursed or did not, a reversed reimbursement, lost inventory, an A-to-z claim or chargeback, or where refunds and reimbursements show in their Amazon money."
+description: "What refunds, returns, claims and reimbursements do to an Amazon seller's money: customer refunds and which part of the referral fee and the FBA fee comes back (less the refund administration fee), returnless and partial refunds, restocking fees and return labels, A-to-z Guarantee claims, chargebacks and SAFE-T claims, FBA inventory reimbursements for lost or damaged inventory, missing inbound, customer returns and removals (IDR portal, claim windows), the Reimbursements report GET_FBA_REIMBURSEMENTS_DATA, refund, chargeback and reimbursement lines in Finances and the settlement report, and Grade and Resell, donations, liquidation defaults and Amazon Resale. For any seller question about what a refund or return cost, what Amazon reimbursed or did not, lost inventory, an A-to-z claim or chargeback, or where refunds and reimbursements show in their Amazon money."
 ---
 
 ## Refunds
@@ -19,9 +19,8 @@ description: "What refunds, returns, claims and reimbursements do to an Amazon s
 ## FBA reimbursements
 
 - Covered: fulfilment-centre loss or damage, missing from inbound, lost or damaged removals, customer returns not returned or returned unsellable through Amazon's fault; not customer-damaged returns. (P-ref-12)
-- Amazon pays most warehouse-lost, warehouse-damaged and customer-return cases without a claim; removal claims are filed manually. (P-ref-13)
-- Since 2025-03-31 pre-order losses pay sourcing cost (Amazon's estimate unless the seller enters one), post-order losses sale price minus fees: read in Amazon's documents, not yet seen on a live account. (P-ref-14)
-- Amazon reverses one paid in error or for a found unit; the reversal row's `original-reimbursement-id` holds the reversed row's `reimbursement-id`, its `original-reimbursement-type` the reversed reason. (P-ref-18, P-ref-20, P-ref-35)
+- Amazon pays most warehouse-lost, warehouse-damaged and customer-return cases without a claim, though its UK texts differ on warehouse-lost units; removal claims are filed manually. (P-ref-13)
+- A reimbursement is booked at the amount paid; how Amazon values one and when it takes one back: @comchatx/cx-amazon-claims-playbook, its claim-value skill. (P-ref-14, P-ref-15, P-ref-18, P-ref-40)
 - Amazon's posts state different claim windows; which the claim forms enforce is read in Amazon's documents, not yet seen on a live account. (P-ref-16)
 
 ## Reads
@@ -34,7 +33,7 @@ description: "What refunds, returns, claims and reimbursements do to an Amazon s
 
 - references/refunds.md: refund lines, fees and where rates are read, who issues a seller-fulfilled refund, dates.
 - references/claims.md: A-to-z, chargebacks, SAFE-T, reserve.
-- references/reimbursements.md: scope, valuation, cash or units, reversals, claim windows, the report's columns.
+- references/reimbursements.md: scope, cash or units, claim windows, the report's columns.
 - references/lines-and-reads.md: Finances, settlement, roles.
 - references/value-recovery.md: Grade and Resell, donations, Resale.
 - references/tools.md: recovery services, tools.

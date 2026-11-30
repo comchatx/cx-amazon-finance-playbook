@@ -41,7 +41,7 @@
 
 - Through the door's roles: Finances and the settlement V2 report (Finance and Accounting only), the reimbursements, FBA returns and removal reports (Pricing or Amazon Fulfillment), the Prime returns and flat return-attribute reports (Pricing), and Data Kiosk Sales and Traffic and seller analytics (Brand Analytics). (P-ref-28)
 - That the reimbursements, FBA returns and removal reports answer on Pricing without Amazon Fulfillment is read in Amazon's documents, not yet seen on a live account. (P-ref-28)
-- The role for Data Kiosk Economics is open: Role Mappings and the Data Kiosk page say Brand Analytics, while Amazon's correction page (2024-07-02) says "The Economics dataset requires the Selling Partner Insights role"; read in Amazon's documents, not yet seen on a live account. (P-ref-28)
+- Data Kiosk Economics needs Selling Partner Insights, by Amazon's correction (2024-07-02) and its developer support (2025-04-23); Role Mappings still lists Brand Analytics; read in Amazon's documents, not yet seen on a live account. (P-ref-28)
 - The ledger and FBA replacements reports need Amazon Fulfillment. (P-ref-28)
 - Seller-fulfilled returns by return date need Inventory and Order Tracking or Direct-to-Consumer Shipping (restricted roles), and the Support API needs Selling Partner Support (restricted). (P-ref-28)
 

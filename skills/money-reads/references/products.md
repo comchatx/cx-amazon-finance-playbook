@@ -23,4 +23,4 @@
 - Economics returns per-product sales, fees by type, ads, the seller's own entered costs and `netProceeds`, by Amazon's stated formula (P-api-22).
 - Economics is refreshed daily, reaches two years back, splits a date range at fee-change dates, and its results are kept 30 days (P-api-22).
 - The Economics preview reaches 120 days ahead (P-api-22).
-- Amazon's pages disagree on the role for Economics: Brand Analytics per Role Mappings and the Data Kiosk page, Selling Partner Insights per Amazon's correction; the live `createQuery` result decides it; read in Amazon's documents, not yet seen on a live account (P-api-23).
+- The role Economics needs: ../refunds-and-reimbursements/references/lines-and-reads.md (P-api-23).

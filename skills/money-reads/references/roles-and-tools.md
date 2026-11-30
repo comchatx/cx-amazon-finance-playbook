@@ -7,7 +7,7 @@
 - `initiatePayout` takes Finance and Accounting or Payment Initiation Service Provider, any one (P-api-13).
 - Role Mappings list only Pricing or Product Listing for the batch fee estimate `getMyFeesEstimates`; whether a call under Finance and Accounting alone is refused is not yet seen on a live account (P-api-19).
 - `getOrderMetrics` is open under Product Listing (P-api-21).
-- Amazon's pages disagree on the role for Data Kiosk Economics: Brand Analytics per Role Mappings, Selling Partner Insights per Amazon's correction; the live `createQuery` result decides it; read in Amazon's documents, not yet seen on a live account (P-api-23).
+- The role Data Kiosk Economics needs: ../refunds-and-reimbursements/references/lines-and-reads.md (P-api-23).
 - The role for each money report type is the one Role Mappings for Types gives (P-api-18).
 - Storage, aged-inventory surcharge, reimbursements and FBA fee preview take Amazon Fulfillment or Pricing; the ledger reports take Amazon Fulfillment only; settlement V2 takes Finance and Accounting; read in Amazon's documents, not yet seen on a live account (P-tool-26, P-api-18).
 - Seller Wallet sits under the Account Information and Payment Initiation Service Provider roles (AISP/PISP), and is not the ordinary seller disbursement (P-api-14).

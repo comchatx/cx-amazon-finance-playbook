@@ -36,10 +36,6 @@
     "should_trigger": true
   },
   {
-    "query": "How do I set my sourcing cost so lost units are reimbursed at the right value?",
-    "should_trigger": true
-  },
-  {
     "query": "我的可用余额为什么这么少？",
     "should_trigger": false
   },
