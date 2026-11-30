@@ -84,9 +84,8 @@ fees-and-charges
 
 refunds-and-reimbursements
   R1 reimbursements-october (US). GET_FBA_REIMBURSEMENTS_DATA: two units lost (6.90 each), one damaged (16.20 cash), one damaged
-     put back as inventory (no money), and a reversal of one lost unit (-6.90) linked by original-reimbursement-id (P-ref-12, -14,
-     -17, -18, -19, -20). The cash rows match the FBAInventoryReimbursement transactions. Valued at Amazon's sourcing-cost estimate
-     unless the seller entered one (P-ref-14): the sherpa's 16.20 is the old batch's cost, the new one is 18.40. Windows are dated
+     put back as inventory (no money), and a reversal of one lost unit (-6.90) linked by original-reimbursement-id (P-ref-12,
+     -17, -18, -19, -20). The cash rows match the FBAInventoryReimbursement transactions. Windows are dated
      facts with their pages (P-ref-16); no SP-API files a claim (P-ref-29).
   R2 refunds-by-date (US). October's refunds counted by posting date against refunds of October orders (some posted in November),
      and Economics' refund-request time; which date is booked is the seller's choice (P-ref-25, P-prof-28).

@@ -33,7 +33,7 @@ The VAT transaction and US sales tax reports answer 403, because the app holds n
 |---|---|---|
 | money-flow | where-is-my-money-us (US); de-paid-not-arrived-and-pay-now (DE) | `listBalances`, `listExpectedPayouts`, `listTransactions` `DEFERRED` with each `maturityDate`; `listPayouts` on the eu origin; `notes/bank-deposits.csv`; `notes/catalog.md`'s DD+14 email |
 | fees-and-charges | october-fees-us; weighted-fba-fee-rose; refund-fee-kept (all US) | October's transactions and settlement rows; the Fee Preview and today's fee estimate against the 2026-09-30 one in the tree; one refund's lines |
-| refunds-and-reimbursements | reimbursements-october; refunds-by-date (both US) | the Reimbursements report and the `FBAInventoryReimbursement` transactions; `notes/costs.csv`; refunds by posting date against order date |
+| refunds-and-reimbursements | reimbursements-october; refunds-by-date (both US) | the Reimbursements report and the `FBAInventoryReimbursement` transactions; refunds by posting date against order date |
 | product-earnings | sherpa-october; all-products-with-overheads (both US) | October's per-product lines; `notes/costs.csv`'s batches; the storage fee report; the Economics query that ends `FATAL` |
 | settlement-reconcile | payout-1105-us (US); de-settlement-eu-format (DE); october-close-us (US) | the settlement documents (US plain, DE gzip with `69,26`); the group's transactions; `listBalances` `asOfDate`; `getOrderMetrics`; `notes/bank-deposits.csv` |
 | tax-lines | de-vat (DE); us-sales-tax-1099k (US) | the DE fee lines' nested VAT; Orders `taxCollections`; the 403 on `GET_VAT_TRANSACTION_DATA`; the US settlement's tax and facilitator rows |

@@ -4,7 +4,7 @@
     "should_trigger": true
   },
   {
-    "query": "Amazon reimbursed a damaged sherpa blanket at 16.20 but my new batch cost 18.40 — is that right?",
+    "query": "Where does the 16.20 Amazon reimbursed for a damaged sherpa blanket show in my settlement?",
     "should_trigger": true
   },
   {
@@ -56,7 +56,7 @@
     "should_trigger": false
   },
   {
-    "query": "Which API role does Data Kiosk Economics need?",
+    "query": "Which report lists the storage fee Amazon charged each of my products?",
     "should_trigger": false
   },
   {
