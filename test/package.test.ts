@@ -131,9 +131,6 @@ it("the Plugins page's field gives every skill its signed words in both language
   for (const name of SKILLS) expect(comchatx.skills[name], name).toEqual(SKILL_WORDS[name]);
   expect(comchatx.builds).toEqual([
     { on: "cx-amazon-sp-api", need: "required" },
-    { on: "@comchatx/cx-amazon-ads", need: "optional", why: { en: "Fills in each product's ad spend Amazon leaves out.", zh: "用于补上亚马逊读不到的单品广告花费。" } },
-    { on: "@comchatx/cx-amazon-stock-playbook", need: "optional", why: { en: "Shows stock costs and when to restock.", zh: "用于看清库存压着要花多少钱、什么时候该补货。" } },
-    { on: "cx-amazon-seller", need: "optional", why: { en: "Tells cx from the start that you sell on Amazon.", zh: "用于让 cx 从第一条消息起就知道你在亚马逊开店。" } },
   ]);
 });
 

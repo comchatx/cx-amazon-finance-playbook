@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6
+
+- `comchatx.builds` no longer lists `@comchatx/cx-amazon-ads`, `@comchatx/cx-amazon-stock-playbook`, `cx-amazon-seller`: nothing in the package uses them.
+
 ## 0.1.5
 
 - How Amazon values a reimbursement and when it takes one back are in the claims playbook's `claim-value` skill; `refunds-and-reimbursements` keeps that a reimbursement is booked at the amount paid.
