@@ -55,7 +55,7 @@ Each file has the same layout:
 12. positions;
 13. verification.
 
-## What the pack holds (proposed at stop point 1; Jack passed it on 2026-11-10)
+## What the pack holds (proposed at stop point 1; passed on 2026-11-10)
 
 - **Skills:** `money-flow`, `fees-and-charges`, `refunds-and-reimbursements`, `product-earnings`, `settlement-reconcile`, `tax-lines`, `money-reads`.
 - **Templates:** `/money-where`, `/fees-review`, `/product-earnings`, `/settlement-check`, `/refunds-review`.
