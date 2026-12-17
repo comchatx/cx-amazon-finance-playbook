@@ -73,7 +73,7 @@ it("the package's name lives in package.json: its repository fields and every fi
   }
 });
 
-/** The words Jack signed on 2026-11-11 for the Plugins page: the card's name and line, each template's and each skill's. */
+/** The words signed on 2026-11-11 for the Plugins page: the card's name and line, each template's and each skill's. */
 const CARD = { name: "Amazon Finance Playbook", en: "Ties out your Amazon payouts, and each product's profit.", zh: "对上亚马逊每期结算和回款，算出每个商品的利润。" } as const;
 const SKILL_WORDS = {
   "money-flow": { zh: "查清钱在哪：递延、预留、可用，何时回款。", en: "Where your money is, and when the next payout goes." },
